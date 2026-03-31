@@ -16,7 +16,7 @@
     "vue-router": "^5.0.3"
   },
   "devDependencies": {
-    "nuxt-og-image": "6.0.1",
+    "nuxt-og-image": "6.2.5",
     "tailwindcss": "^4.2.1"
   }
 }
